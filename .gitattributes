@@ -1,0 +1,5 @@
+# Keep files byte-for-byte: tweets contain Windows line breaks (\r\n) that must not change.
+*.csv -text
+
+# Prompt files: keep them byte-for-byte too (no line-break conversion by Git).
+prompt/*.txt -text

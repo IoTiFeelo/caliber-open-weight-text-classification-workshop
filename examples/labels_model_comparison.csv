@@ -1,0 +1,16 @@
+id,ra_label,reference_14b_label,run_14b_label,run_14b_first_token_probability,run_30b_a3b_label,run_30b_a3b_first_token_probability,models_agree
+1291143677134475264,Relevant,Relevant,Relevant,1.0,Relevant,1.0,True
+1234161540577800192,Irrelevant,Irrelevant,Irrelevant,1.0,Irrelevant,1.0,True
+1317895913923371010,Irrelevant,Relevant,Relevant,0.9941,Relevant,1.0,True
+1316736710026330115,Relevant,Relevant,Relevant,0.9993,Relevant,1.0,True
+1271511077201698816,Irrelevant,Relevant,Relevant,0.9423,Irrelevant,1.0,False
+1268228829262143488,Relevant,Irrelevant,Irrelevant,0.9773,Relevant,0.9992,False
+1212346988286631936,Irrelevant,Irrelevant,Irrelevant,1.0,Irrelevant,1.0,True
+1245731941736906752,Irrelevant,Irrelevant,Irrelevant,1.0,Irrelevant,1.0,True
+1252813494480588801,Irrelevant,Irrelevant,Irrelevant,0.9764,Irrelevant,0.9805,True
+1269541198089211905,Irrelevant,Relevant,Relevant,0.9329,Relevant,0.8067,True
+1270847993797844992,Irrelevant,Relevant,Relevant,1.0,Relevant,0.9496,True
+1275907967896956928,Relevant,Relevant,Relevant,1.0,Relevant,1.0,True
+1248095355067150336,Relevant,Relevant,Relevant,1.0,Relevant,0.9999,True
+1260311968977694721,Relevant,Irrelevant,Irrelevant,0.9688,Relevant,1.0,False
+1236472965983657986,Relevant,Irrelevant,Irrelevant,0.9988,Irrelevant,0.9999,True

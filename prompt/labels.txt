@@ -1,0 +1,7 @@
+# The labels the model can give, one per line. Lines starting with # are ignored.
+# A number before a label is another way the model may give that label
+# (the prompt says "irrelevant (0) or relevant (1)"). The number is optional.
+# If you change the labels, change the prompt too: system.txt and
+# user_prefix.txt tell the model which labels to use.
+1 Relevant
+0 Irrelevant

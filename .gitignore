@@ -1,0 +1,10 @@
+# Outputs of label_csv.py / label_csv.R: they contain your texts and model replies.
+labels*.csv
+*.raw.jsonl
+*.damaged
+
+# Python cache
+__pycache__/
+
+# Except the example runs kept on purpose in examples/.
+!examples/*
